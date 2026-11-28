@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support — Skyward</title>
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <a class="brand" href="./"><img src="icon.png" alt="">SKYWARD</a>
+    <div class="nav-links">
+      <a href="privacy.html">Privacy</a>
+      <a href="support.html">Support</a>
+    </div>
+  </nav>
+
+  <main class="legal">
+    <div class="eyebrow">Support</div>
+    <h1 style="font-size:clamp(40px,7vw,64px)">How can we help?</h1>
+    <p>Skyward is built to work on-device. Most questions are about permissions and compass alignment.</p>
+
+    <div class="card">
+      <h2 style="font-size:26px">Contact</h2>
+      <p>Open an issue on GitHub and include your iPhone model, iOS version, and what you were doing when the problem occurred:</p>
+      <p><a class="button primary" href="https://github.com/MadhuHullekere/skyward-support/issues">Open a support issue</a></p>
+      <p class="small">No account is required inside Skyward. GitHub issues are public; do not include personal or location information.</p>
+    </div>
+
+    <div class="faq"><details><summary>Camera access is off. Can I still use the app?</summary><p>Yes. Skyward works with a synthetic night-sky background if camera access is denied or switched off. Open <strong>Layers → Camera</strong> to turn the live camera on or off.</p></details></div>
+    <div class="faq"><details><summary>How do I see the sky below my feet?</summary><p>Turn on <strong>Layers → 360° sky</strong>, then point the iPhone toward the ground. Skyward draws a translucent “through Earth” overlay with the stars and planets on the far side of the celestial sphere.</p></details></div>
+    <div class="faq"><details><summary>The labels do not line up with the sky.</summary><p>Move away from magnets, metal, and magnetic phone mounts. Sweep the phone in a figure-eight to calibrate the compass. If it is still slightly off, use <strong>Layers → Alignment</strong> to shift the sky, or pinch to adjust the field of view.</p></details></div>
+    <div class="faq"><details><summary>Do I need an internet connection?</summary><p>No. The catalog and astronomy calculations are bundled with the app. A place name may use Apple’s geocoder when location is available, but the sky itself is computed offline.</p></details></div>
+    <div class="faq"><details><summary>Why does the app show San Francisco?</summary><p>If location permission is denied or no fix is available, Skyward uses a demo observing site so the sky is still usable. The location chip is labeled DEMO in that case.</p></details></div>
+    <div class="faq"><details><summary>Which devices are supported?</summary><p>Skyward supports iPhone on iOS 17 or later. A rear camera and motion sensors are needed for the live pointing experience.</p></details></div>
+
+    <p class="small" style="margin-top:30px">Skyward is not affiliated with Apple. Apple, iPhone, and App Store are trademarks of Apple Inc.</p>
+  </main>
+
+  <footer><p>© 2026 Skyward.</p></footer>
+</div>
+</body>
+</html>
