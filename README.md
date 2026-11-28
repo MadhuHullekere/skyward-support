@@ -2,11 +2,15 @@
 
 Public privacy policy and support pages for the Skyward iPhone app.
 
+## Enable the polished site
+
+In this repository: **Settings → Pages → Deploy from a branch → main → /docs → Save**. The Markdown pages above are already public and usable without Pages.
+
 ## Live pages
 
 - Privacy: https://github.com/MadhuHullekere/skyward-support/blob/main/PRIVACY.md
 - Support: https://github.com/MadhuHullekere/skyward-support/blob/main/SUPPORT.md
-- GitHub Pages version (ready in `docs/`): https://madhuhullekere.github.io/skyward-support/
+- GitHub Pages version (ready in `docs/`; enable Pages to publish): https://madhuhullekere.github.io/skyward-support/
 
 - Landing: https://madhuhullekere.github.io/skyward-support/
 - Privacy: https://madhuhullekere.github.io/skyward-support/privacy.html
